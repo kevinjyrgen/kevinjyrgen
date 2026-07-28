@@ -12,8 +12,8 @@ I build machine learning applications with a focus on **efficiency** — models 
 
 ## 🛠 Tech I work with
 
-**Languages:** Java · Python · SQL
-**Backend:** Spring Boot · Spring Data JPA · PostgreSQL · Liquibase
+**Languages:** Java · Python · SQL · Swift
+**Backend:** PostgreSQL
 **ML/AI:** Watson NLP · scikit-learn fundamentals · efficient model architectures
 
 ## 📌 Highlights
